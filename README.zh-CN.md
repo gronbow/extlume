@@ -1,5 +1,7 @@
 # ExtLume — Windows 外接显示器亮度工具
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [![CI](https://github.com/gronbow/extlume/actions/workflows/ci.yml/badge.svg)](https://github.com/gronbow/extlume/actions/workflows/ci.yml)
 
 <img src="assets/app-logo.png" alt="ExtLume 应用图标" width="128">
@@ -90,4 +92,4 @@ probe.cmd
 
 ## 许可证
 
-[MIT](LICENSE)
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，第三方材料仍适用其各自的许可。
