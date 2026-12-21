@@ -1,5 +1,7 @@
 # ExtLume — External monitor brightness for Windows
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [![CI](https://github.com/gronbow/extlume/actions/workflows/ci.yml/badge.svg)](https://github.com/gronbow/extlume/actions/workflows/ci.yml)
 
 <img src="assets/app-logo.png" alt="ExtLume app icon" width="128">
@@ -112,4 +114,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and
 
 ## License
 
-[MIT](LICENSE)
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials remain subject to their respective licenses.

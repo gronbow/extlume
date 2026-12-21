@@ -7,5 +7,4 @@ dark rounded-square background.
 - `app-logo.png` — trimmed raster logo for documentation
 - `logo-source.png` — selected high-resolution source artwork
 
-These original project assets are distributed under the repository's MIT
-license. They are not copied from another monitor-control project.
+These original project assets are distributed under the repository's [MIT + NO CLAUDE License (MITNC-1.0)](../LICENSE). They are not copied from another monitor-control project.
